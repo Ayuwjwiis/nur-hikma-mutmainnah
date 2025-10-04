@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Perlindungan Hutan: Menjaga Paru-Paru Dunia dari Kerusakan</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #d0f0c0, #f0f9e8);
+      color: #27632a;
+      padding: 20px;
+    }
+
+    header {
+      background: linear-gradient(to right, #2e7d32);
+      color: #fafafa;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 2.2em;
+      font-weight: 700;
+      border-radius: 0 0 20px 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      margin-bottom: 40px;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #ffffffcc;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1b4d1b;
+      margin-top: 0;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin: 20px 0;
+      padding-left: 20px;
+      color: #2e7d32;
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin: 30px 0;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    button {
+      display: block;
+      margin: 20px auto;
+      background-color: #388e3c;
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      font-size: 1.1em;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #2e7d2e;
+    }
+
+    #edukasi {
+      display: none;
+      background-color: #e6f2e6;
+      border-left: 5px solid #388e3c;
+      padding: 25px 20px;
+      border-radius: 12px;
+      font-size: 1.05em;
+      color: #255d25;
+      margin-top: 30px;
+    }
+
+    /* Kalkulator styling */
+    .kalkulator {
+      background-color: #daf1d7;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(56, 142, 60, 0.3);
+      max-width: 400px;
+      margin: 40px auto 0 auto;
+    }
+
+    .kalkulator label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #2e7d32;
+    }
+
+    .kalkulator input {
+      width: 100%;
+      padding: 10px;
+      font-size: 1em;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #8bc34a;
+      box-sizing: border-box;
+    }
+
+    .kalkulator button {
+      width: 100%;
+      padding: 12px 0;
+      font-size: 1.1em;
+      font-weight: 600;
+    }
+
+    .kalkulator #hasilJumlah {
+      margin-top: 15px;
+      font-weight: 700;
+      color: #1b4d1b;
+      text-align: center;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <header>Perlindungan Hutan: Menjaga Paru-Paru Dunia dari Kerusakan</header>
+
+  <main>
+    <h2>Kenapa Hutan Penting untuk Dunia?</h2>
+    <p>
+      Hutan dikenal sebagai paru-paru dunia karena mampu menyerap karbon dioksida dan menghasilkan oksigen yang sangat penting bagi kelangsungan hidup makhluk hidup di bumi. Kerusakan hutan melalui penebangan liar, kebakaran, dan perubahan penggunaan lahan menyebabkan menurunnya kualitas udara dan mempercepat perubahan iklim global.
+    </p>
+
+    <h2>Langkah-Langkah Perlindungan Hutan</h2>
+    <ul>
+      <li>Melestarikan hutan dengan menjaga keanekaragaman hayati.</li>
+      <li>Mendukung program reboisasi dan penghijauan daerah yang gundul.</li>
+      <li>Mengurangi penggunaan produk berbasis kayu ilegal.</li>
+      <li>Mengedukasi masyarakat tentang pentingnya menjaga hutan.</li>
+      <li>Melaksanakan pengawasan ketat terhadap aktivitas penebangan liar.</li>
+    </ul>
+
+     <h2>Contoh hutan yang terjaga</h2>
+    <div class="image-gallery">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.iECOWU5aEoZTmYKBM3a4dQHaEo?pid=Api&P=0&h=220" alt="Barang bekas didaur ulang" loading="lazy" />
+      </div>
+
+      <h2>Contoh hutan yang terjaga</h2>
+    <div class="image-gallery">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.9JernNp7ntmQpYbN0QLJhgHaE0?pid=Api&P=0&h=220" alt="Barang bekas didaur ulang" loading="lazy" />
+      </div>
+
+    <button id="toggleEdukasiBtn">Tampilkan Edukasi Tambahan</button>
+
+    <div id="edukasi">
+      <h3>Edukasi Tambahan tentang Perlindungan Hutan</h3>
+      <p>
+        Hutan tidak hanya menyediakan udara bersih, tetapi juga menjadi habitat bagi jutaan spesies tanaman dan hewan. Dengan menjaga hutan, kita juga menjaga keseimbangan ekosistem yang mendukung kehidupan manusia. Setiap tindakan kecil, seperti menanam pohon atau mengurangi penggunaan kertas, dapat memberikan dampak besar bagi bumi.
+      </p>
+      <p>
+        Mari bergandeng tangan dalam menjaga paru-paru dunia agar tetap sehat dan lestari bagi generasi sekarang dan yang akan datang.
+      </p>
+    </div>
+
+    <!-- Kalkulator Penjumlahan -->
+    <div class="kalkulator">
+      <h2>Kalkulator Penjumlahan Sederhana</h2>
+      <label for="angka1">Masukkan angka pertama:</label>
+      <input type="number" id="angka1" placeholder="Contoh: 5" />
+
+      <label for="angka2">Masukkan angka kedua:</label>
+      <input type="number" id="angka2" placeholder="Contoh: 7" />
+
+      <button onclick="hitungJumlah()">Hitung Jumlah</button>
+
+      <p id="hasilJumlah"></p>
+    </div>
+  </main>
+
+  <script>
+    // Toggle edukasi tambahan
+    const btn = document.getElementById('toggleEdukasiBtn');
+    const edukasi = document.getElementById('edukasi');
+
+    btn.addEventListener('click', () => {
+      if (edukasi.style.display === 'none' || edukasi.style.display === '') {
+        edukasi.style.display = 'block';
+        btn.textContent = 'Sembunyikan Edukasi Tambahan';
+      } else {
+        edukasi.style.display = 'none';
+        btn.textContent = 'Tampilkan Edukasi Tambahan';
+      }
+    });
+
+    // Fungsi kalkulator penjumlahan sederhana
+    function hitungJumlah() {
+      const angka1 = parseFloat(document.getElementById('angka1').value);
+      const angka2 = parseFloat(document.getElementById('angka2').value);
+      const hasil = document.getElementById('hasilJumlah');
+
+      if (isNaN(angka1) || isNaN(angka2)) {
+        hasil.textContent = "Mohon masukkan kedua angka dengan benar.";
+        hasil.style.color = 'red';
+        return;
+      }
+
+      const jumlah = angka1 + angka2;
+      hasil.style.color = '#1b4d1b';
+      hasil.textContent = `Hasil penjumlahan: ${jumlah}`;
+    }
+  </script>
+</body>
+</html>
